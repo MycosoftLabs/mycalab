@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Type-checking / lint caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Docker
+docker-compose.override.yml
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Jupyter / lab notebooks (checkpoints only — notebooks may be tracked)
+.ipynb_checkpoints/
+
+# Compiled / binary artifacts
+*.so
+*.o
+*.a
+
+# Logs
+*.log
+logs/
+
+# Data files that should not be committed
+*.csv
+*.parquet
+*.hdf5
+data/
+!data/.gitkeep
